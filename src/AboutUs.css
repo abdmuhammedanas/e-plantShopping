@@ -1,33 +1,35 @@
 .about-us-container {
-    width: 1000px;
-    /* margin: 0 auto; */
-    /* padding: 20px; */
-    /* background-color: red; */
-    text-align: justify;
-  }
-  
-  .about-us-heading {
-    font-size: 32px;
-    font-weight: bold;
-    color: #333;
-    margin-bottom: 20px;
-  }
-  
-  .about-us-description {
-    font-size: 18px;
-    color: #666;
-    margin-bottom: 30px;
-    text-align: center;
-  }
-  
-  .about-us-content {
-    font-size: 18px;
-    margin-bottom: 20px;
-  }
-  .plant_logo_right{
-    text-align: right;
-  }
+  width: 100%;
+  max-width: 760px;
+  margin: 0 auto;
+  padding: clamp(24px, 5vw, 48px);
+  border-radius: 16px;
+  background: #fff;
+  box-shadow: 0 12px 36px rgb(21 55 31 / 14%);
+  color: #26352a;
+  line-height: 1.7;
+  text-align: left;
+}
 
-  .plant_logo_left{
-    text-align: left;
-  }
+.about-us-heading {
+  margin-bottom: 12px;
+  color: #245c35;
+  font-size: clamp(1.75rem, 4vw, 2.4rem);
+  text-align: center;
+}
+
+.about-us-description {
+  margin-bottom: 28px;
+  color: #52775b;
+  font-size: 1.15rem;
+  text-align: center;
+}
+
+.about-us-content {
+  margin-bottom: 18px;
+  font-size: 1rem;
+}
+
+.about-us-content:last-child {
+  margin-bottom: 0;
+}

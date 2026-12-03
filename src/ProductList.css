@@ -39,6 +39,14 @@ body {
    
 }
 
+.store-navigation {
+    gap: 28px;
+}
+
+.store-navigation > a {
+    white-space: nowrap;
+}
+
 /* Product Grid */
 .product-grid {
     display:flex;
@@ -163,14 +171,23 @@ body {
 .cart{
     color: white;
     display: flex;
+    position: relative;
+    margin: 0;
 }
 .cart_quantity_count{
-    margin-top: 16px;
-    /* background-color: red; */
-    margin-left: 27px;
     position: absolute;
-    font-size: 29px;
-
+    top: 0;
+    right: 0;
+    display: grid;
+    min-width: 24px;
+    height: 24px;
+    padding: 0 5px;
+    place-items: center;
+    border-radius: 999px;
+    background-color: #e74c3c;
+    color: white;
+    font-size: 14px;
+    line-height: 1;
 }
 .plantname_heading{
    display: flex;
@@ -214,6 +231,12 @@ body {
   .product-button:hover {
     background-color: #45a049;
   }
+
+    .product-button:disabled,
+    .product-button:disabled:hover {
+      background-color: #888;
+      cursor: not-allowed;
+    }
   
   .product-button.added-to-cart {
     background-color: grey; /* Grey when product is added */
@@ -234,6 +257,16 @@ body {
         flex-direction: column; /* Change flex direction to stack items vertically */
         align-items: center; /* Align items to the center of the container */
       }
+
+        .store-navigation {
+          width: 100% !important;
+          justify-content: center !important;
+          gap: 20px;
+        }
+
+        .store-navigation > a {
+          font-size: 20px !important;
+        }
     
       .tag {
         margin-bottom: 20px; /* Add margin bottom for spacing */
